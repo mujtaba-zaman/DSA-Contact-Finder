@@ -1,17 +1,19 @@
-# DSA: Contact Finder
+# Contactly — DSA Contact Finder
 
-A tiny contact book that demonstrates two common data structure and algorithm ideas without extra libraries.
+A clean, responsive contact book that makes beginner DSA ideas visible in a useful little app. It starts with **120 generated demo contacts**. Add your own contacts, search names or numbers, and sort the list A–Z or Z–A. New contacts are saved in your browser on this device.
 
-## Concepts
+## Run it
 
-- **Array:** contacts are kept in a simple list.
-- **Linear search:** check each contact until the name matches. For `n` contacts, the worst case takes `O(n)` checks.
-- **Insertion sort:** build a sorted list by inserting each contact into its correct place. It is easy to follow and takes `O(n²)` time in the worst case.
+1. Download or clone this repository.
+2. Open `index.html` in a browser, or open this folder in VS Code and use the **Live Server** extension.
+3. Search for a name/number or use the form to add a contact.
 
-## Run
+No packages, server, or setup are needed. The browser stores added contacts in local storage.
 
-```sh
-node app.js
-```
+## DSA concepts
 
-The example prints all contacts, searches for a name, and prints the alphabetically sorted list. Try changing the search term or adding a contact to the array.
+- **Array:** the contact list is an array of objects.
+- **Linear search:** `linearSearch` checks each contact for a matching name or phone. Worst case: `O(n)`.
+- **Insertion sort:** `insertionSortByName` orders results alphabetically. Worst case: `O(n²)`.
+
+The demo numbers are generated examples and are not intended to represent real people.
